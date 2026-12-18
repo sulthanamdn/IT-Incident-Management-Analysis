@@ -1,0 +1,13 @@
+Metric,Value
+Total Events,141712.0
+Total Incidents,24918.0
+Mean Resolution Time,178.1715820563308
+Median Resolution Time,22.1
+P90 Resolution Time,381.54833333333335
+Mean Closure Time,315.32863391925514
+Median Closure Time,145.86666666666667
+Reopen Rate,1.1036198731840436
+Reassignment Rate,45.62565213901597
+Priority Escalation Rate,1.0955935468336142
+Missing Resolution Timestamp,1556.0
+Changed SLA Indicator,9114.0

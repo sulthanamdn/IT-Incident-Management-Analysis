@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Environment and credentials
+.env
+.env.*
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw and large processed data
+data/raw/
+data/processed/incident_master_final.csv
+
+# Temporary Tableau extracts
+*.hyper
+
+# Temporary files
+*.tmp
+*.log
